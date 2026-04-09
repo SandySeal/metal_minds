@@ -1,0 +1,23 @@
+pacemaker.ai
+
+Commodity traders and buyers operate in environments with high volatility, fragmented information, and constant uncertainty. Critical decisions—such as buy now vs. later, hedge vs. stay exposed, or stock up vs. run lean—must be made under time pressure and incomplete information. The goal of this challenge is to design and prototype a solution that transforms raw market signals into actionable decision intelligence.
+
+Participants will combine:
+
+Historical price data (daily, 1 year, single commodity)
+
+News data (title, full article, source link)
+
+…into a system that:
+
+Explains what is happening in the market
+
+Provides reasoning for why it is happening
+
+Anticipates what could happen next
+
+Translates insights into clear, actionable decisions
+
+There is no prescribed architecture. Solutions may take the form of agent systems, dashboards, copilots, or hybrid approaches.
+
+Objective: Enable better, faster, and more confident decisions.
